@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "Resume.html",
+    "href": "Resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Download Resume"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ella Hinkle’s Website",
+    "section": "",
+    "text": "Education\nUniversity: Current Senior Statistics and Data Science student at University of California, Los Angeles with a minor in Data Science Engineering\nSchool related activities: Dean’s Honor List, LAERI Data Manager Intern, UCLA Recreation Supervisor, The Den (Creative Content Committee), Chi Omega\n\n\nExperience\nHuron Digital Intern: Under the Data Management and Analytics team, analyzed critical data elements for a large scale hospital for an overall data management and cleansing process.\nLAERI Data Manager Intern: Help maintain the Los Angeles Education Research Institute data server and research processes by creating scalable data checks, doing disclosure reviews, and creating back end solutions to problems.\nQualcomm Data Science and Advanced Analytics Intern: Created a data cleansing pipeline and modeling method for ATE testing data to try and predict passing devices that failed at early stages of testing by analyzing emitted voltage waveforms."
+  }
+]
