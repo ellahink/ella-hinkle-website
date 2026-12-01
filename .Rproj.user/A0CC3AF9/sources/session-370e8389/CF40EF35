@@ -3,7 +3,7 @@
     "path": "~/Downloads/Stats140XP/Section Project/Section Final Project/_quarto.yml",
     "project_path": "_quarto.yml",
     "type": "yaml",
-    "hash": "3095385549",
+    "hash": "75077485",
     "contents": "",
     "dirty": false,
     "created": 1796093336592.0,
@@ -12,15 +12,15 @@
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "8,18",
+        "cursorPosition": "9,15",
         "scrollLine": "3"
     },
     "folds": "",
-    "lastKnownWriteTime": 1796095256,
+    "lastKnownWriteTime": 1796097954,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1796095256323,
+    "last_content_update": 1796097954466,
     "read_only": false,
     "read_only_alternatives": []
 }

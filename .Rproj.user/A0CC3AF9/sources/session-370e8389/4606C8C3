@@ -5,7 +5,7 @@
     "type": "quarto_markdown",
     "hash": "0",
     "contents": "",
-    "dirty": true,
+    "dirty": false,
     "created": 1796093336513.0,
     "source_on_save": false,
     "relative_order": 1,
@@ -17,15 +17,15 @@
         "docOutlineVisible": "1",
         "rmdVisualCollapsedChunks": "",
         "rmdVisualModeLocation": "2:0",
-        "cursorPosition": "27,0",
-        "scrollLine": "22"
+        "cursorPosition": "1,30",
+        "scrollLine": "0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1796095254,
+    "lastKnownWriteTime": 1796096739,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1796096254199,
+    "last_content_update": 1796096739,
     "read_only": false,
     "read_only_alternatives": []
 }
