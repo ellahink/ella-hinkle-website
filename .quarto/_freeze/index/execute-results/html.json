@@ -1,0 +1,15 @@
+{
+  "hash": "fb68db4ed4e6b9c7d8849609741dfa02",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Ella Hinkle's Website\"\nabout:\n  template: jolla\n  image: EllaHinkle_Headshot.jpg\n  links:\n    - icon: linkedin\n      text: linkedin\n      href: www.linkedin.com/in/ella-hinkle-492543295\n---\n\n## Education\n\nTo learn more about Quarto websites visit <https://quarto.org/docs/websites>.\n\n\n::: {.cell}\n\n```{.r .cell-code}\n1 + 1\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 2\n```\n\n\n:::\n:::\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
